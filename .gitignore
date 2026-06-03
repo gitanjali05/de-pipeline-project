@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# dbt
+dbt_project/github_analytics/target/
+dbt_project/github_analytics/dbt_packages/
+logs/
+
+# Docker
+*.log
